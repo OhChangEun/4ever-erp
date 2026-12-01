@@ -15,7 +15,7 @@
     "eslint": ">=9"
   },
   "devDependencies": {
-    "@typescript-eslint/parser": "^8.69.0",
+    "@typescript-eslint/parser": "^8.73.0",
     "eslint": "^9.39.5",
     "vitest": "^5.1.0"
   }
